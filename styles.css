@@ -1,0 +1,25 @@
+﻿body{
+margin:20px;
+font-family:verdana, Geneva, Tahoma, sans-serif;
+}
+.avatar{
+width:150px;
+}
+
+.card{
+border:2px solid #1d2d44;
+margin:0 auto;
+padding:20px;
+background:;
+display:flex;
+justify-content:space-around;
+width:400px;
+text-align:center;
+color:#640d14;
+background:#dda15e;
+border-bottom:5px solid #640d14;
+}
+h5{font-style:italic;
+color:#fffcf2;
+margin-left:5px;
+}
